@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: {{ include "microservice-helm.fullname" . }}
+  labels:
+    {{- include "microservice-helm.labels" . | nindent 4 }}
+spec:
+  containers:
+    - name: {{ .Chart.Name }}
+      image: {{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}
+      imagePullPolicy: {{ .Values.image.imagePullPolicy }}
+      ports:
+        - containerPort: {{ .Values.service.port }} 

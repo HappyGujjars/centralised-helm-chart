@@ -1,0 +1,7 @@
+apiVersion: v2
+name: centralized-helm
+description: A Helm chart for centralized deployment
+type: application
+version: 0.1.2
+appVersion: "1.0"
+

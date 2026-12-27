@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  centralized-helm:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-28T01:16:32.465945+05:30"
+    description: A Helm chart for centralized deployment
+    digest: 57218e5d918f182638b3f015787f4a413d8e33f0889d8ebb2d90a72ca503cd45
+    name: centralized-helm
+    type: application
+    urls:
+    - centralized-helm-0.1.2.tgz
+    version: 0.1.2
+generated: "2026-12-28T01:16:32.464719+05:30"
